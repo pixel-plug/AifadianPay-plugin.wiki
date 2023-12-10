@@ -1,1 +1,2 @@
-Welcome to the AifadianPay-plugin wiki!
+# AifadianPay
+本插件将爱发电支付集成到Spigot服务器中，你可以轻松的创建商品让玩家捐赠服务器
