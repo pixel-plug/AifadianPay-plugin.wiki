@@ -20,7 +20,9 @@
 
 如果你认可我的工作，可以请我喝一杯可乐 这是我的爱发电地址: [https://afdian.net/a/zshzsh](https://afdian.net/a/zshzsh)
 或者直接扫收款码
-![0df8a76db999af5f1b3e2f7160b0ac3](https://github.com/meteorOSS/AifadianPay-plugin/assets/61687266/bf844d77-5328-4f78-8270-80f7089e488a)
+
+![pay](https://github.com/meteorOSS/AifadianPay-plugin/assets/61687266/6872d027-72c6-4211-b8a5-f787e6f9e1cd)
+
 
 
 
