@@ -1,4 +1,6 @@
 
+<iframe src="https://afdian.net/leaflet?slug=zshzsh" width="640" scrolling="no" height="200" frameborder="0"></iframe><iframe src="https://afdian.net/leaflet?slug=zshzsh" width="640" scrolling="no" height="200" frameborder="0"></iframe>
+
 # AifadianPay
 本插件将爱发电支付集成到Spigot服务器中，你可以轻松的创建商品让玩家捐赠服务器
 
@@ -7,4 +9,3 @@
 
 在开始之前，请先注册一个 [爱发电](https://afdian.net) 账号
 
-<iframe src="https://afdian.net/leaflet?slug={1}" width="640" scrolling="no" height="200" frameborder="0"></iframe><iframe src="https://afdian.net/leaflet?slug=zshzsh" width="640" scrolling="no" height="200" frameborder="0"></iframe>
