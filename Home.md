@@ -20,13 +20,6 @@
 2. [添加商品](https://github.com/meteorOSS/AifadianPay-plugin/wiki/%E6%B7%BB%E5%8A%A0%E5%95%86%E5%93%81)
 
 
-# 计划中的内容
-☐ 发货CDK兑换
-
-☐ 自动拉取爱发电商品列表，创建配置文件模板
-
-☐ 累积发电奖励
-
 # 捐赠
 
 如果你认可我的工作，可以请我喝一杯可乐 这是我的爱发电地址: [https://afdian.net/a/zshzsh](https://afdian.net/a/zshzsh)
